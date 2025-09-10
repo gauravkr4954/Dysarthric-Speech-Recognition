@@ -21,4 +21,4 @@ I trained and tested the model on the TORGO dataset, which is specifically desig
 For evaluation, I used Word Error Rate (WER)—a standard metric that calculates the number of substitutions, insertions, and deletions in the predicted transcription compared to the actual text. This is computed using the jiwer package.
 
 # Dataset
-
+https://drive.google.com/file/d/1c7qSZupRLlg1Vt4GqUsIAhhnvZ6lClP6/view?usp=sharing
